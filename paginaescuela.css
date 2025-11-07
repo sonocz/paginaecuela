@@ -1,0 +1,318 @@
+/* Importar fuente Montserrat desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+:root {
+  --color-primario: #C62828;
+  --color-secundario: #E0E0E0;
+  --color-gris: #807A7A;
+  --color-blanco: #FFFFFF;
+  --fuente-principal: 'Montserrat', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fuente-principal);
+  background-color: var(--color-blanco);
+  color: #333;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* -------------------- HEADER -------------------- */
+
+.site-header {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 1rem 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  height: 60px;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  color: var(--color-secundario);
+}
+
+/* -------------------- NAV -------------------- */
+
+.main-nav {
+  position: relative;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: var(--color-blanco);
+  cursor: pointer;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-list a {
+  color: var(--color-blanco);
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem;
+  transition: background 0.3s;
+}
+
+.nav-list a:hover {
+  background-color: var(--color-secundario);
+  color: var(--color-primario);
+  border-radius: 4px;
+}
+
+/* -------------------- HERO -------------------- */
+
+.hero {
+  background-color: var(--color-secundario);
+  padding: 4rem 0;
+}
+
+.hero-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h2 {
+  color: var(--color-primario);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text .cta-row {
+  margin-top: 1.5rem;
+}
+
+.hero-media {
+  flex: 1;
+}
+
+/* -------------------- BOTONES -------------------- */
+
+.btn {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 1rem;
+  display: inline-block;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #a32121;
+}
+
+.btn.ghost {
+  background-color: transparent;
+  border: 2px solid var(--color-primario);
+  color: var(--color-primario);
+}
+
+.btn.ghost:hover {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+/* -------------------- SECCIONES -------------------- */
+
+.section {
+  padding: 4rem 0;
+}
+
+.section h3 {
+  color: var(--color-primario);
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.timeline {
+  margin-top: 2rem;
+}
+
+.timeline-item {
+  border-left: 4px solid var(--color-primario);
+  padding-left: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* -------------------- PROMO -------------------- */
+
+.promo {
+  background-color: var(--color-secundario);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background-color: var(--color-blanco);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.promo-cta {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+/* -------------------- LISTA ACADÉMICA -------------------- */
+
+.list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.list-grid li {
+  background: var(--color-secundario);
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+/* -------------------- FORMULARIO -------------------- */
+
+.contact-form {
+  margin-top: 2rem;
+}
+
+.form-row {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+input, textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: var(--fuente-principal);
+}
+
+#form-status {
+  margin-top: 1rem;
+  color: var(--color-primario);
+  font-weight: bold;
+}
+
+/* -------------------- CONTACT INFO -------------------- */
+
+.contact-info {
+  margin-top: 2rem;
+  background-color: var(--color-secundario);
+  padding: 1rem;
+  border-radius: 4px;
+}
+
+/* -------------------- FOOTER -------------------- */
+
+.site-footer {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.social a {
+  color: var(--color-blanco);
+  margin: 0 0.5rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* -------------------- RESPONSIVE -------------------- */
+
+@media (max-width: 768px) {
+  .nav-list {
+    flex-direction: column;
+    background-color: var(--color-primario);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-list.show {
+    display: flex;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
